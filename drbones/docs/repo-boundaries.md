@@ -2,19 +2,17 @@
 
 This doctrine file holds source/project and external repository boundary rules routed from root `AGENTS.md`.
 
-## Starting a new project from this skeleton
+## Starting a new project
 
-If this skeleton is being used to start a new project, use GitHub's **Use this template** feature to create a new repository.
+For a new GitHub project, use **Use this template** on lightrock/drbones. The default branch already places Doctor Bones in `drbones/`. For an existing project, use [the optional installer](install-in-project.md). The host owns its root layout and guidance. Do not copy the upstream repository over an existing project or activate its CI automatically. Legacy root layouts and the upstream source are still supported.
 
-Then treat the new project repository as the durable project memory for the work.
-
-The project should not live only in chat.
+Then treat the host repository as the durable project memory for the work. The project should not live only in chat.
 
 ## Doctor Bones source-repo boundary
 
 `lightrock/drbones` is the public Doctor Bones source/template repository.
 
-A copied or template-created repository is the user's project repository.
+The host repository is the user's project repository. Its Doctor Bones directory contains the project-specific governance records.
 
 Do not create project-specific workorders, lessons learned, project doctrine, project examples, project issue plans, or project-specific memory in `lightrock/drbones` unless the human explicitly says they are contributing to Doctor Bones itself.
 
@@ -22,7 +20,7 @@ Before creating or suggesting a workorder, identify the intended work target:
 
 ```text
 source/template repo: lightrock/drbones
-project repo: <the user's copied Doctor Bones-based repository>
+project repo: <the host repository>
 ```
 
 If the human's request is about improving Doctor Bones itself, it is allowed to create or modify workorders in `lightrock/drbones`.

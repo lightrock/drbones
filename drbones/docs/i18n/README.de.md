@@ -1,3 +1,5 @@
+> Hinweis: Die Standardinstallation befindet sich jetzt im Unterordner `drbones/` des eigenen Projekts. Die untenstehenden älteren Startanweisungen beziehen sich auf das bisherige Wurzellayout. Siehe die [aktuellen Installationsanweisungen](../install-in-project.md).
+
 Die öffentliche Einführung findest du auf der [Doctor Bones GitHub Pages Site](https://lightrock.github.io/drbones/).
 
 # Doctor Bones

@@ -1,3 +1,5 @@
+> Nota: la instalación predeterminada ahora utiliza la subcarpeta `drbones/` del proyecto propio. Las instrucciones de inicio antiguas que aparecen abajo corresponden al diseño anterior en la raíz. Consulta las [instrucciones actuales de instalación](../install-in-project.md).
+
 Para la introducción pública, consulta el [sitio de Doctor Bones en GitHub Pages](https://lightrock.github.io/drbones/).
 
 # Doctor Bones

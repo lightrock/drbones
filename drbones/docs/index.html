@@ -114,7 +114,7 @@
       <div class="actions">
         <a class="button" href="https://github.com/lightrock/drbones">Open the GitHub repository</a>
         <a class="button secondary" href="https://github.com/lightrock/drbones/blob/main/README.md">Read the README</a>
-        <a class="button secondary" href="https://github.com/lightrock/drbones/blob/main/TODO.md">Read the TODO</a>
+        <a class="button secondary" href="https://github.com/lightrock/drbones/blob/main/drbones/TODO.md">Read the TODO</a>
       </div>
     </section>
 
@@ -127,7 +127,7 @@
       </p>
       <p style="margin-top: 14px;">
         The open work is to turn the discipline into more executable repo artifacts: schemas, rubrics,
-        examples, checks, and integration hooks. The rough list lives in <a href="https://github.com/lightrock/drbones/blob/main/TODO.md">TODO.md</a>.
+        examples, checks, and integration hooks. The rough list lives in <a href="https://github.com/lightrock/drbones/blob/main/drbones/TODO.md">TODO.md</a>.
       </p>
     </section>
 
@@ -155,6 +155,7 @@
 
     <section class="section">
       <h2>How it starts</h2>
+      <p>Use this template to create a new repository with DrBones already in its drbones/ folder, or <a href="https://github.com/lightrock/drbones/blob/main/drbones/docs/install-in-project.md">install Doctor Bones in its drbones/ subfolder</a>. Your project keeps its own README, source layout and CI.</p>
       <p>You can begin by pointing a foreground AI at the GitHub repository. The AI reads the repo guidance first, then helps decide whether the next move is advice, a prompt, a small doc edit, or a workorder for an executor.</p>
       <div class="steps">
         <div class="step"><span class="num">1</span><div><h3>Use GitHub as the shared memory</h3><p>The repository carries the current project instructions. Chat memory is useful, but repo state wins.</p></div></div>
@@ -165,14 +166,14 @@
 
     <section class="section">
       <h2>Example startup prompt</h2>
-      <p>This is the basic shape. Replace the repository URL with the project repository created from the Doctor Bones template.</p>
+      <p>This is the basic shape. Replace the repository URL with the host project repository containing the drbones/ folder.</p>
       <pre><code>You are the foreground AI for &lt;your project repository URL&gt;.
 
 Current repo state beats chat memory. Inspect the current project repository before giving
 architecture advice, writing workorders, or suggesting repo changes.
 
-Read README.md, examples/README.md, readme_pmp.md, AGENTS.md, and the relevant folder
-guidance from the project repository first. Then identify current state, target, constraints,
+Read the host README and instructions, then drbones/AGENTS.md,
+drbones/examples/README.md, drbones/readme_pmp.md, and relevant routed guidance. Then identify current state, target, constraints,
 foreground/executor decision, and the smallest useful next move.</code></pre>
     </section>
 
@@ -325,7 +326,7 @@ of flying things that need to be coordinated with a mission objective.</code></p
     <footer>
       This is the rendered public entry point. The working source of truth is the
       <a href="https://github.com/lightrock/drbones">Doctor Bones GitHub repository</a>.
-      See also the <a href="https://github.com/lightrock/drbones/blob/main/TODO.md">working TODO</a>.
+      See also the <a href="https://github.com/lightrock/drbones/blob/main/drbones/TODO.md">working TODO</a>.
     </footer>
   </main>
 </body>

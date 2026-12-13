@@ -1,3 +1,5 @@
+> Nota: a instalação padrão agora fica na subpasta `drbones/` do próprio projeto. As instruções antigas abaixo correspondem ao layout anterior na raiz. Consulte as [instruções atuais de instalação](../install-in-project.md).
+
 Para a introdução pública, veja o [site do Doctor Bones no GitHub Pages](https://lightrock.github.io/drbones/).
 
 # Doctor Bones
