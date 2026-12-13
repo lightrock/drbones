@@ -4,7 +4,7 @@ This doctrine file holds source/project and external repository boundary rules r
 
 ## Starting a new project
 
-Create the host project independently, then install Doctor Bones in its `drbones/` subfolder using [the installer](install-in-project.md). The host owns its root layout and guidance. Do not copy the upstream repository over an existing project or activate its CI automatically. Legacy root layouts and the upstream source are still supported.
+For a new GitHub project, use **Use this template** on lightrock/drbones. The default branch already places Doctor Bones in `drbones/`. For an existing project, use [the optional installer](install-in-project.md). The host owns its root layout and guidance. Do not copy the upstream repository over an existing project or activate its CI automatically. Legacy root layouts and the upstream source are still supported.
 
 Then treat the host repository as the durable project memory for the work. The project should not live only in chat.
 

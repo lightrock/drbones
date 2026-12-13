@@ -78,4 +78,4 @@ Do not pretend a quick syntax check is a full gate.
 
 ## Host installation boundary
 
-For new projects, place Doctor Bones in `drbones/`. Its local documentation links and internal paths are relative to that directory. Host layout, root README, AI guidance and CI remain host-owned. Do not treat nested `.github/` references as activated workflows. The translated README notices identify legacy instructions pending full translation synchronization.
+The default template branch places Doctor Bones in `drbones/`. Keep the host root limited to project-owned files and minimal discovery/CI adapters. The upstream public website and historical workorders are preserved on the public-site branch; publish GitHub Pages from public-site:/docs, not main:/docs. Its local documentation links and internal paths are relative to that directory. Host layout, root README, AI guidance and CI remain host-owned. Do not treat nested `.github/` references as activated workflows. The translated README notices identify legacy instructions pending full translation synchronization.

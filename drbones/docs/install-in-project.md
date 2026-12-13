@@ -2,13 +2,17 @@
 
 The host repository owns its name, README, source code, tests, documentation, CI and project-specific rules. Doctor Bones is a subordinate discipline and memory layer, not the project's skeleton.
 
-## Default installation
+## New GitHub projects (default)
+
+Open [lightrock/drbones](https://github.com/lightrock/drbones), select **Use this template**, then **Create a new repository**. The default branch already contains the nested `drbones/` directory. No clone, installer, or manual move is needed. The root README is a placeholder for your own project and the root AGENTS.md is only a discovery link. The root GitHub Actions workflow is a small adapter; replace or remove it if your project does not need it. The Doctor Bones license applies to Doctor Bones, not automatically to host project files.
+
+## Existing projects (optional installer)
 
 Create or choose your own project directory first. Clone Doctor Bones into a separate temporary or tools directory, not inside the host. From its checkout, run:
 
 ```sh
 git clone https://github.com/lightrock/drbones.git
-python drbones/tools/install_drbones.py /path/to/my-project
+python drbones/drbones/tools/install_drbones.py /path/to/my-project
 ```
 
 The installer copies the committed upstream snapshot to the host's `drbones/`. It does not create nested Git history, import upstream workorders, modify existing host files, or activate upstream GitHub workflows. It refuses to replace an existing installation. Commit the resulting folder in the host repository so project memory is durable.
@@ -32,13 +36,13 @@ my-project/
     tests/
 ```
 
-All Doctor Bones paths are relative to its own directory unless explicitly identified as host paths. Project workorders live in `drbones/workorders/` but may name authorized changes anywhere in the host repository. The upstream `lightrock/drbones` is not the host.
+All Doctor Bones paths are relative to its own directory unless explicitly identified as host paths. Project workorders live in `drbones/workorders/` but may name authorized changes anywhere in the host repository. The upstream `lightrock/drbones` is not the host when developing a separate project.
 
 For agents that automatically discover only root-level guidance, optionally add this line to the host's own AGENTS.md (do not overwrite existing instructions):
 
 > Read drbones/AGENTS.md and its relevant routed guidance before planning or executing project work. Host-specific instructions and human authority remain in force.
 
-Foreground startup: identify the host repository, read its README and applicable instructions, then read `drbones/AGENTS.md`, `drbones/readme_pmp.md`, and relevant examples and doctrine. In the standalone source repository or a legacy root-layout installation, those same Doctor Bones paths have no prefix.
+Foreground startup: identify the host repository, read its README and applicable instructions, then read `drbones/AGENTS.md`, `drbones/readme_pmp.md`, and relevant examples and doctrine. In a legacy root-layout installation, those same Doctor Bones paths have no prefix.
 
 From the host root, run:
 

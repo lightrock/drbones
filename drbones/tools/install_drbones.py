@@ -58,8 +58,12 @@ def main() -> int:
     parser.add_argument("project", type=Path, help="Existing host project directory")
     args = parser.parse_args()
     try:
+        prefix = subprocess.check_output(
+            ["git", "-C", str(SOURCE), "rev-parse", "--show-prefix"], text=True
+        ).strip().rstrip("/")
+        tree = f"HEAD:{prefix}" if prefix else "HEAD"
         snapshot = subprocess.check_output(
-            ["git", "-C", str(SOURCE), "archive", "--format=zip", "HEAD"]
+            ["git", "-C", str(SOURCE), "archive", "--format=zip", tree]
         )
         target = install_snapshot(args.project, snapshot)
     except (OSError, ValueError, zipfile.BadZipFile, subprocess.CalledProcessError) as exc:
