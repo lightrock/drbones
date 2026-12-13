@@ -46,7 +46,7 @@ If the intents are compatible, merge the intent, not just the text.
 
 If the intents are incompatible, stop and ask the human for the governing decision.
 
-Create a resolving workorder when needed.
+Create a resolving workorder when needed. Apply the same principle before implementation: accumulated workorders may be reconciled by the designated lead AI as a batch, not just merged after patches collide. See [workorder intake](workorder-intake.md).
 
 ## Folder hierarchy doctrine
 

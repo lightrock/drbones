@@ -38,6 +38,7 @@ Read the smallest relevant doctrine surface before acting:
 | --- | --- |
 | Day-in-the-life pattern matching, example choice, or workflow teaching stories | [`examples/TRIGGER_MAP.md`](examples/TRIGGER_MAP.md) and [`examples/README.md`](examples/README.md) |
 | Workorder creation, naming, required headings, checks, completion notes | [`workorders/README.md`](workorders/README.md), [`workorders/TEMPLATE.md`](workorders/TEMPLATE.md), [`schemas/workorder-contract.json`](schemas/workorder-contract.json) |
+| Workorder intake, issue tracking, batch triage, consolidation and merge by intent | [`docs/workorder-intake.md`](docs/workorder-intake.md) |
 | Playbook creation or execution | [`playbooks/README.md`](playbooks/README.md) and the relevant `playbooks/<workflow-name>/PLAYBOOK.md` |
 | Lessons learned rules | [`lessons-learned/README.md`](lessons-learned/README.md) |
 | PFEM-lite or PFCOMM-lite analysis, evidence/command boundary review, full PFEM/PFCOMM inspection rule | [`docs/architecture-lenses.md`](docs/architecture-lenses.md) |
@@ -68,7 +69,7 @@ source/template repo: lightrock/drbones
 project repo: <the host repository>
 ```
 
-When the human says `make a workorder`, `create a workorder`, or `write a workorder`, follow [`workorders/README.md`](workorders/README.md) and give the executor line:
+A checked-in workorder enters the intake queue; it is not automatically an execution assignment. The designated lead AI may reconcile a batch within delegated authority, using a new workorder and preserving source intent. Explicit human assignments remain valid. When the human says `make a workorder`, `create a workorder`, or `write a workorder`, follow [`workorders/README.md`](workorders/README.md) and, when execution is authorized, give the executor line:
 
 ```text
 Read drbones/workorders/YYYY-MM-DD-HHMM-by-githubusername-short-task-name.md and execute it.

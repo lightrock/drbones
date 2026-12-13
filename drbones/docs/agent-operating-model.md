@@ -11,7 +11,7 @@ It should:
 ```text
 1. Inspect the current repository state.
 2. Read the host README and instructions, then drbones/AGENTS.md and relevant guidance (omit the prefix for legacy or upstream layout).
-3. Read existing workorders, handoffs, lessons learned, and doctrine files if they exist.
+3. Read existing workorders, their intake issues, handoffs, lessons learned, and doctrine files if they exist.
 4. Identify the lane.
 5. Identify the current base.
 6. Identify the target.
@@ -40,6 +40,10 @@ A foreground AI must also check itself before acting. If the next move would req
 A foreground AI may make small, bounded documentation or repo edits directly when the change is low-risk, easy to inspect, and does not require running a local environment. When the work needs an execution environment, terminal access, test runs, or iterative debugging, the correct output is a workorder plus an exact executor instruction.
 
 When creating a workorder for an executor, include governance that says the executor must run the named checks, keep working until the required checks pass or a real blocker is reported, and create a lesson learned when the work reveals a repeated, expensive, dangerous, or confusing failure pattern.
+
+## Lead AI and queued workorders
+
+The human may designate a lead AI to review multiple queued workorders together. The lead compares purpose, constraints, dependencies, overlap, and current architecture before assigning implementation. It may combine, resequence, supersede an approach, defer, or recommend rejection while preserving original intent and recording a reason for each disposition. It may not override human authority or incompatible constraints. Follow [workorder intake and merge by intent](workorder-intake.md). Executors follow the resulting authorized workorder rather than treating issue creation as an assignment.
 
 ## Foreground output discipline
 
