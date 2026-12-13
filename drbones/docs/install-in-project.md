@@ -54,3 +54,7 @@ python -m pytest drbones/tests
 Run host-specific tests separately. The nested `.github/` files are reference material only; GitHub does not activate workflows or PR templates from that location. A host may explicitly integrate the checks into its own CI, without replacing host workflows.
 
 Upgrades must reconcile upstream changes with local workorders, lessons, doctrine and other project memory; do not replace the folder blindly. This installer is for initial installation only.
+
+## Workorder issue automation
+
+New template repositories include the active root `.github/workflows/workorder-issues.yml`. Enable GitHub Issues and Actions in the host repository. For existing-project installations, copy the reference workflow from `drbones/.github/workflows/workorder-issues.yml` into the host's root `.github/workflows/` after review. It requests only contents read and issues write. See [workorder intake](workorder-intake.md) for its default-branch and manual backfill behavior.

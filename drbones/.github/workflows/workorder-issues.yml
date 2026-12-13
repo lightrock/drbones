@@ -1,0 +1,36 @@
+name: Workorder intake
+
+on:
+  push:
+    paths:
+      - 'drbones/workorders/**'
+      - 'drbones/tools/sync_workorder_issues.py'
+      - '.github/workflows/workorder-issues.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: drbones-workorder-intake
+  cancel-in-progress: false
+
+jobs:
+  register:
+    if: github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read current default branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Register committed workorders
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python drbones/tools/sync_workorder_issues.py

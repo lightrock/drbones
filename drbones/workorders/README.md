@@ -34,7 +34,7 @@ create a workorder
 write a workorder
 ```
 
-create a dated workorder under `workorders/` and give the exact executor line described below.
+create a dated workorder under `workorders/`. Registration is not execution authorization. Give the exact executor line below only when the human or authorized lead has assigned execution.
 
 ## Filename pattern
 
@@ -111,14 +111,14 @@ A lesson learned is not required for every workorder. It is required when the pr
 
 ## Executor instruction
 
-After a workorder exists, give the executor one exact line, relative to the host repository root (omit drbones/ for the upstream source or legacy root layout):
+After a workorder is authorized for execution, give the executor one exact line, relative to the host repository root (omit drbones/ for the upstream source or legacy root layout):
 
 ```text
 Read drbones/workorders/YYYY-MM-DD-HHMM-by-githubusername-short-task-name.md and execute it.
 
 ```
 
-Use the real filename; omit the drbones/ prefix for the upstream source or a legacy root layout.
+Use the real filename; omit the drbones/ prefix for a legacy root layout.
 
 ## Completion note
 
@@ -142,3 +142,9 @@ lessons learned created or not needed
 open questions
 exact workorder path
 ```
+
+## Intake and batch reconciliation
+
+A permanent workorder committed to the host default branch is automatically indexed by a GitHub issue when the root issue-sync workflow is enabled. The issue links to the canonical file and its recorded revision. Closed issues count as existing records; retries do not reopen them. Workorders on unmerged branches are proposals until accepted into the default branch.
+
+A workorder may remain queued. The designated lead AI may review accumulated workorders as a batch, preserve their intents and constraints, and propose or authorize a better combined implementation within its delegated authority. Record a new dated consolidation workorder, link each original and its issue, and retain original files. Never silently discard intent or close source issues merely because a consolidation is proposed. See [intake and merge-by-intent doctrine](../docs/workorder-intake.md).
