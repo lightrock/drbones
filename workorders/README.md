@@ -17,10 +17,10 @@ Before creating or committing a workorder, verify that the current repository is
 
 ```text
 source/template repo: lightrock/drbones
-project repo: <the user's copied Doctor Bones-based repository>
+project repo: <the host repository>
 ```
 
-`lightrock/drbones` should receive workorders only for Doctor Bones template/source work. Project-specific workorders belong in the user's copied Doctor Bones-based project repository.
+`lightrock/drbones` should receive workorders only for Doctor Bones template/source work. Project-specific workorders belong in the host project's drbones/ directory (or legacy root layout).
 
 If the current repository appears to be `lightrock/drbones` but the task sounds project-specific, stop before creating a workorder and ask for or infer the correct project repository. When unsure, provide a copy/paste workorder body in chat instead of committing it to `lightrock/drbones`.
 
@@ -111,13 +111,14 @@ A lesson learned is not required for every workorder. It is required when the pr
 
 ## Executor instruction
 
-After a workorder exists, give the executor one exact line:
+After a workorder exists, give the executor one exact line, relative to the host repository root (omit drbones/ for the upstream source or legacy root layout):
 
 ```text
-Read workorders/YYYY-MM-DD-HHMM-by-githubusername-short-task-name.md and execute it.
+Read drbones/workorders/YYYY-MM-DD-HHMM-by-githubusername-short-task-name.md and execute it.
+
 ```
 
-Use the real filename.
+Use the real filename; omit the drbones/ prefix for the upstream source or a legacy root layout.
 
 ## Completion note
 
@@ -127,7 +128,7 @@ Suggested PR body block:
 
 ```text
 ## Workorder
-Executed: workorders/YYYY-MM-DD-HHMM-by-githubusername-short-task-name.md
+Executed: drbones/workorders/YYYY-MM-DD-HHMM-by-githubusername-short-task-name.md
 ```
 
 The completion note should also report:

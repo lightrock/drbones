@@ -80,13 +80,13 @@ Create project workorders in drbones/workorders/, not in the upstream repository
 
 ## Workorder shortcut
 
-For substantial work in your copied project repository, talk with the foreground AI until the task is clear, then say:
+For substantial work in your host project repository, talk with the foreground AI until the task is clear, then say:
 
 ```text
 Create a workorder and also show it to me here.
 ```
 
-You can copy a link to the workorder file and tell your executor AI, working in an environment for your project repository, to perform it.
+You can copy a link to the workorder file under drbones/workorders/ and tell your executor AI, working in an environment for your project repository, to perform it.
 
 You can also copy/paste the workorder body if you asked the foreground AI to show it first. Keep that copy/paste block clean: no citations, assistant notes, explanations, extra links, or commentary inside the workorder body.
 

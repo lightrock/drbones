@@ -75,3 +75,7 @@ Focused checks are for the area being changed.
 Full gates are for release preparation, semantic closure, broad plumbing changes, stabilization, or anything that could break the project contract across multiple areas.
 
 Do not pretend a quick syntax check is a full gate.
+
+## Host installation boundary
+
+For new projects, place Doctor Bones in `drbones/`. Its local documentation links and internal paths are relative to that directory. Host layout, root README, AI guidance and CI remain host-owned. Do not treat nested `.github/` references as activated workflows. The translated README notices identify legacy instructions pending full translation synchronization.

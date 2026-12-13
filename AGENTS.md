@@ -71,7 +71,8 @@ project repo: <the host repository>
 When the human says `make a workorder`, `create a workorder`, or `write a workorder`, follow [`workorders/README.md`](workorders/README.md) and give the executor line:
 
 ```text
-Read workorders/YYYY-MM-DD-HHMM-by-githubusername-short-task-name.md and execute it.
+Read drbones/workorders/YYYY-MM-DD-HHMM-by-githubusername-short-task-name.md and execute it.
+
 ```
 
 Do not use rolling workorder names such as `current-task.md`, `latest.md`, or `next.md`.
