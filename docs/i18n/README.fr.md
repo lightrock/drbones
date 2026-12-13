@@ -1,3 +1,5 @@
+> Note : l'installation par défaut se fait désormais dans le sous-dossier `drbones/` du projet. Les anciennes instructions ci-dessous concernent la disposition à la racine. Voir les [instructions d'installation actuelles](../install-in-project.md).
+
 Pour l'introduction publique, consulte le [site GitHub Pages de Doctor Bones](https://lightrock.github.io/drbones/).
 
 # Doctor Bones

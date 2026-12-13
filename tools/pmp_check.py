@@ -498,7 +498,7 @@ def run_checks(repo_root: Path, area: str) -> list[CheckResult]:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Run PMP repository governance checks.")
-    parser.add_argument("--repo-root", default=".", help="Repository root to check. Defaults to current directory.")
+    parser.add_argument("--repo-root", default=str(Path(__file__).resolve().parents[1]), help="Doctor Bones directory to check. Defaults to the directory containing this tool.")
     parser.add_argument("--area", choices=["workorders", "all"], default="all", help="Area to check.")
     args = parser.parse_args(argv)
 

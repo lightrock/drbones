@@ -1,8 +1,8 @@
 # AGENTS.md
 
-This file is for AI assistants and executor agents working inside the Doctor Bones `lightrock/drbones` source/template repository.
+This file is for AI assistants and executor agents using Doctor Bones, either in the upstream source repository or inside a host project's `drbones/` directory.
 
-It is the global router. Keep reusable detail in the linked doctrine files instead of turning this root file into a junk drawer.
+It is the Doctor Bones router. Keep reusable detail in the linked doctrine files instead of turning this root file into a junk drawer.
 
 ## Core rule
 
@@ -14,9 +14,9 @@ Current repository state beats chat memory. If repository state conflicts with r
 
 ## Repository state and source/project boundary
 
-`lightrock/drbones` is the public Doctor Bones source/template repository. A copied or template-created repository is the user's project repository.
+`lightrock/drbones` is the public Doctor Bones source/template repository. The host repository is the user's actual project; Doctor Bones normally lives in its `drbones/` subfolder. Resolve all Doctor Bones paths in this guidance relative to the directory containing this AGENTS.md. Host source paths are relative to the host root. Read the host's own README and instructions as well. Workorders may authorize changes outside drbones/ within the host, but the installation grants no automatic authority. See [installation](docs/install-in-project.md).
 
-Project-specific workorders, lessons learned, project doctrine, project examples, project issue plans, or project-specific memory belong in the user's copied Doctor Bones-based project repository, not in `lightrock/drbones`, unless the human explicitly says they are contributing to Doctor Bones itself.
+Project-specific workorders, lessons learned, project doctrine, project examples, project issue plans, or project-specific memory belong in the host project's Doctor Bones directory, not in `lightrock/drbones`, unless the human explicitly says they are contributing to Doctor Bones itself.
 
 For source/project boundary rules, new-project startup guidance, and external repository read-only safety, read [`docs/repo-boundaries.md`](docs/repo-boundaries.md).
 
@@ -65,7 +65,7 @@ Before creating or suggesting a workorder, identify the intended work target:
 
 ```text
 source/template repo: lightrock/drbones
-project repo: <the user's copied Doctor Bones-based repository>
+project repo: <the host repository>
 ```
 
 When the human says `make a workorder`, `create a workorder`, or `write a workorder`, follow [`workorders/README.md`](workorders/README.md) and give the executor line:

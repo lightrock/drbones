@@ -10,7 +10,7 @@ It should:
 
 ```text
 1. Inspect the current repository state.
-2. Read README.md and AGENTS.md.
+2. Read the host README and instructions, then drbones/AGENTS.md and relevant guidance (omit the prefix for legacy or upstream layout).
 3. Read existing workorders, handoffs, lessons learned, and doctrine files if they exist.
 4. Identify the lane.
 5. Identify the current base.
@@ -95,7 +95,7 @@ The handoff should tell the next worker:
 ```text
 repository: <owner/repo>
 current repo state beats chat memory
-read README.md and AGENTS.md
+read the host README and instructions plus drbones/AGENTS.md (or legacy root AGENTS.md)
 read relevant workorders and doctrine files
 identify current state as "verify against repo"
 state the project lane
